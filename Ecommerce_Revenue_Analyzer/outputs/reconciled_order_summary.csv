@@ -1,0 +1,14 @@
+order_id,order_date,customer_id,customer_segment,campaign_code,order_status,delivery_status,gross_sales,discounts,refunds,net_revenue,estimated_product_cost,estimated_contribution,reconciliation_note
+O1001,2026-10-01,C001,Consumer,SAVE10,Delivered,Delivered,62.0,0.0,0.0,62.0,23.5,38.5,Recognized sales after discounts/refunds
+O1002,2026-10-02,C002,Corporate,BIZ15,Delivered,Delivered,80.0,4.0,0.0,76.0,42.0,34.0,Recognized sales after discounts/refunds
+O1003,2026-10-03,C003,Home Office,SAVE10,Partially Refunded,Delivered,45.0,0.0,8.0,37.0,21.0,16.0,Partial refund deducted
+O1004,2026-10-04,C001,Consumer,,Cancelled,Cancelled,0.0,0.0,0.0,0.0,0.0,0.0,Cancelled order excluded from revenue
+O1005,2026-10-05,C004,Corporate,BIZ15,Delivered,Delivered,110.0,11.0,0.0,99.0,56.0,43.0,Recognized sales after discounts/refunds
+O1006,2026-10-06,C005,Consumer,SAVE10,Refunded,Delivered,36.0,0.0,30.0,6.0,10.5,-4.5,Refund deducted; inspect any remaining line-level amount
+O1007,2026-10-07,C006,Home Office,FREESHIP,Delivered,Delivered,45.0,0.0,0.0,45.0,21.0,24.0,Recognized sales after discounts/refunds
+O1008,2026-10-08,C002,Corporate,BIZ15,Delivered,Delayed,160.0,8.0,0.0,152.0,84.0,68.0,Recognized sales after discounts/refunds
+O1009,2026-10-09,C007,Consumer,SAVE10,Delivered,Delivered,25.0,0.0,0.0,25.0,10.0,15.0,Recognized sales after discounts/refunds
+O1010,2026-10-10,C008,Home Office,,Delivered,Delivered,55.0,0.0,0.0,55.0,28.0,27.0,Recognized sales after discounts/refunds
+O1011,2026-10-11,C009,Consumer,SAVE10,Delivered,Delivered,24.0,0.0,0.0,24.0,7.0,17.0,Recognized sales after discounts/refunds
+O1012,2026-10-12,C010,Corporate,BIZ15,Delivered,Delivered,80.0,4.0,0.0,76.0,42.0,34.0,Recognized sales after discounts/refunds
+O1013,2026-10-13,C011,Consumer,SAVE10,Delivered,Delivered,45.0,0.0,0.0,45.0,21.0,24.0,Recognized sales after discounts/refunds

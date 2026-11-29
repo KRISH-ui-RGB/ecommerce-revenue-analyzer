@@ -1,0 +1,15 @@
+order_id,order_date,customer_id,customer_segment,campaign_code,order_status,order_discount_pct,refund_amount,delivery_status
+O1001,2026-10-01,C001,Consumer,SAVE10,Delivered,0,0,Delivered
+O1002,2026-10-02,C002,Corporate,BIZ15,Delivered,5,0,Delivered
+O1003,2026-10-03,C003,Home Office,SAVE10,Partially Refunded,0,8,Delivered
+O1004,2026-10-04,C001,Consumer,,Cancelled,0,0,Cancelled
+O1005,2026-10-05,C004,Corporate,BIZ15,Delivered,10,0,Delivered
+O1006,2026-10-06,C005,Consumer,SAVE10,Refunded,0,30,Delivered
+O1007,2026-10-07,C006,Home Office,FREESHIP,Delivered,0,0,Delivered
+O1008,2026-10-08,C002,Corporate,BIZ15,Delivered,5,0,Delayed
+O1009,2026-10-09,C007,Consumer,SAVE10,Delivered,0,0,Delivered
+O1010,2026-10-10,C008,Home Office,,Delivered,0,0,Delivered
+O1010,2026-10-10,C008,Home Office,,Delivered,0,0,Delivered
+O1011,2026-10-11,C009,Consumer,SAVE10,Delivered,0,0,Delivered
+O1012,2026-10-12,C010,Corporate,BIZ15,Delivered,5,0,Delivered
+O1013,2026-10-13,C011,Consumer,SAVE10,UnknownStatus,0,0,Delivered

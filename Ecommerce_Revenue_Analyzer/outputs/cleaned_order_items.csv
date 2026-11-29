@@ -1,0 +1,15 @@
+item_id,order_id,product_id,product_name,quantity,unit_price,item_refund
+I001,O1001,P001,Wireless Mouse,2,25.0,0
+I002,O1001,P003,USB-C Cable,1,12.0,0
+I003,O1002,P002,Mechanical Keyboard,1,80.0,0
+I004,O1003,P004,Laptop Stand,1,45.0,8
+I005,O1004,P001,Wireless Mouse,1,25.0,0
+I006,O1005,P005,Webcam,2,55.0,0
+I007,O1006,P003,USB-C Cable,3,12.0,30
+I008,O1007,P004,Laptop Stand,1,45.0,0
+I009,O1008,P002,Mechanical Keyboard,2,80.0,0
+I010,O1009,P001,Wireless Mouse,1,25.0,0
+I011,O1010,P005,Webcam,1,55.0,0
+I012,O1011,P003,USB-C Cable,2,12.0,0
+I013,O1012,P002,Mechanical Keyboard,1,80.0,0
+I014,O1013,P004,Laptop Stand,1,45.0,0

@@ -1,0 +1,6 @@
+product_id,product_name,units_sold,gross_sales,discounts,refunds,net_revenue,estimated_cost,estimated_contribution
+P002,Mechanical Keyboard,4,320.0,16.0,0.0,304.0,168.0,136.0
+P005,Webcam,3,165.0,11.0,0.0,154.0,84.0,70.0
+P004,Laptop Stand,3,135.0,0.0,8.0,127.0,63.0,64.0
+P001,Wireless Mouse,4,75.0,0.0,0.0,75.0,30.0,45.0
+P003,USB-C Cable,6,72.0,0.0,30.0,42.0,21.0,21.0

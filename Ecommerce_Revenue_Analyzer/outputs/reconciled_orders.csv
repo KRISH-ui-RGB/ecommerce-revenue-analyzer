@@ -1,0 +1,15 @@
+item_id,order_id,product_id,product_name,quantity,unit_price,item_refund,order_date,customer_id,customer_segment,campaign_code,order_status,order_discount_pct,refund_amount,delivery_status,unit_cost,gross_sales,discount_amount,allocated_order_refund,total_refund,net_revenue,estimated_product_cost,estimated_contribution,contribution_margin_pct,reconciliation_note
+I001,O1001,P001,Wireless Mouse,2,25.0,0,2026-10-01,C001,Consumer,SAVE10,Delivered,0,0,Delivered,10.0,50.0,0.0,0.0,0.0,50.0,20.0,30.0,60.0,Recognized sales after discounts/refunds
+I002,O1001,P003,USB-C Cable,1,12.0,0,2026-10-01,C001,Consumer,SAVE10,Delivered,0,0,Delivered,3.5,12.0,0.0,0.0,0.0,12.0,3.5,8.5,70.83333333333334,Recognized sales after discounts/refunds
+I003,O1002,P002,Mechanical Keyboard,1,80.0,0,2026-10-02,C002,Corporate,BIZ15,Delivered,5,0,Delivered,42.0,80.0,4.0,0.0,0.0,76.0,42.0,34.0,44.73684210526316,Recognized sales after discounts/refunds
+I004,O1003,P004,Laptop Stand,1,45.0,8,2026-10-03,C003,Home Office,SAVE10,Partially Refunded,0,8,Delivered,21.0,45.0,0.0,0.0,8.0,37.0,21.0,16.0,43.24324324324324,Partial refund deducted
+I005,O1004,P001,Wireless Mouse,1,25.0,0,2026-10-04,C001,Consumer,,Cancelled,0,0,Cancelled,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Cancelled order excluded from revenue
+I006,O1005,P005,Webcam,2,55.0,0,2026-10-05,C004,Corporate,BIZ15,Delivered,10,0,Delivered,28.0,110.0,11.0,0.0,0.0,99.0,56.0,43.0,43.43434343434344,Recognized sales after discounts/refunds
+I007,O1006,P003,USB-C Cable,3,12.0,30,2026-10-06,C005,Consumer,SAVE10,Refunded,0,30,Delivered,3.5,36.0,0.0,0.0,30.0,6.0,10.5,-4.5,-75.0,Refund deducted; inspect any remaining line-level amount
+I008,O1007,P004,Laptop Stand,1,45.0,0,2026-10-07,C006,Home Office,FREESHIP,Delivered,0,0,Delivered,21.0,45.0,0.0,0.0,0.0,45.0,21.0,24.0,53.333333333333336,Recognized sales after discounts/refunds
+I009,O1008,P002,Mechanical Keyboard,2,80.0,0,2026-10-08,C002,Corporate,BIZ15,Delivered,5,0,Delayed,42.0,160.0,8.0,0.0,0.0,152.0,84.0,68.0,44.73684210526316,Recognized sales after discounts/refunds
+I010,O1009,P001,Wireless Mouse,1,25.0,0,2026-10-09,C007,Consumer,SAVE10,Delivered,0,0,Delivered,10.0,25.0,0.0,0.0,0.0,25.0,10.0,15.0,60.0,Recognized sales after discounts/refunds
+I011,O1010,P005,Webcam,1,55.0,0,2026-10-10,C008,Home Office,,Delivered,0,0,Delivered,28.0,55.0,0.0,0.0,0.0,55.0,28.0,27.0,49.09090909090909,Recognized sales after discounts/refunds
+I012,O1011,P003,USB-C Cable,2,12.0,0,2026-10-11,C009,Consumer,SAVE10,Delivered,0,0,Delivered,3.5,24.0,0.0,0.0,0.0,24.0,7.0,17.0,70.83333333333334,Recognized sales after discounts/refunds
+I013,O1012,P002,Mechanical Keyboard,1,80.0,0,2026-10-12,C010,Corporate,BIZ15,Delivered,5,0,Delivered,42.0,80.0,4.0,0.0,0.0,76.0,42.0,34.0,44.73684210526316,Recognized sales after discounts/refunds
+I014,O1013,P004,Laptop Stand,1,45.0,0,2026-10-13,C011,Consumer,SAVE10,Delivered,0,0,Delivered,21.0,45.0,0.0,0.0,0.0,45.0,21.0,24.0,53.333333333333336,Recognized sales after discounts/refunds

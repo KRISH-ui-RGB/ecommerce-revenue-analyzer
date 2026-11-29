@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenue Analyzer | Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">E</div>
+                <div>
+                    <h2>RevenueIQ</h2>
+                    <p>Analytics Platform</p>
+                </div>
+            </div>
+
+            <p class="nav-heading">WORKSPACE</p>
+            <nav>
+                <a href="#dashboard" class="nav-link active">▦ &nbsp; Dashboard</a>
+                <a href="#orders" class="nav-link">▤ &nbsp; Manage Orders</a>
+                <a href="#analytics" class="nav-link">▥ &nbsp; Analytics</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <span class="status-dot"></span>
+                <span id="connection-status">Connecting to server...</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">BUSINESS OVERVIEW</p>
+                    <h1>E-Commerce Analyzer</h1>
+                    <p class="subtitle">Track revenue, orders and customer profitability.</p>
+                </div>
+                <button class="primary-button" id="add-order-top">+ Add New Order</button>
+            </header>
+
+            <section id="dashboard">
+                <div class="section-heading">
+                    <div>
+                        <h2>Performance Overview</h2>
+                        <p>Live figures calculated from your saved database records.</p>
+                    </div>
+                    <button class="secondary-button" id="refresh-button">↻ Refresh</button>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-label">Completed Revenue</div>
+                        <div class="stat-value" id="revenue-value">₹0.00</div>
+                        <p class="stat-note">Completed orders only</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-label">Estimated Contribution</div>
+                        <div class="stat-value" id="contribution-value">₹0.00</div>
+                        <p class="stat-note">Revenue minus product cost</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-label">Total Orders</div>
+                        <div class="stat-value" id="orders-value">0</div>
+                        <p class="stat-note">All saved orders</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-label">Contribution Margin</div>
+                        <div class="stat-value" id="margin-value">0.0%</div>
+                        <p class="stat-note">Contribution / revenue</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="orders" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Order Management</h2>
+                        <p>Add, edit and delete records stored in your database.</p>
+                    </div>
+                    <input id="search-orders" type="search"
+                           placeholder="Search orders or customers...">
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Product</th>
+                                <th>Qty</th>
+                                <th>Unit Price</th>
+                                <th>Unit Cost</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="orders-table">
+                            <tr>
+                                <td colspan="8" class="empty-state">Loading orders...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p id="table-message" class="message" role="status"></p>
+            </section>
+
+            <section id="analytics" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Revenue Breakdown</h2>
+                        <p>Order revenue and estimated contribution by product.</p>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-legend">
+                        <span><i class="legend-revenue"></i> Revenue</span>
+                        <span><i class="legend-contribution"></i> Contribution</span>
+                    </div>
+                    <div id="product-chart" class="chart-area">
+                        <p class="empty-state">Your product chart will appear here.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                RevenueIQ · E-Commerce Revenue Leakage and Customer Profitability Analyzer
+            </footer>
+        </main>
+    </div>
+
+    <div class="modal-backdrop" id="order-modal" hidden>
+        <div class="modal" role="dialog" aria-modal="true"
+             aria-labelledby="modal-title">
+            <div class="modal-heading">
+                <div>
+                    <p class="eyebrow">ORDER MANAGEMENT</p>
+                    <h2 id="modal-title">Add New Order</h2>
+                </div>
+                <button type="button" class="close-button" id="close-modal"
+                        aria-label="Close form">×</button>
+            </div>
+
+            <form id="order-form">
+                <input type="hidden" id="edit-order-id">
+
+                <label for="order-number">Order Number</label>
+                <input id="order-number" required maxlength="50"
+                       placeholder="ORD-1001">
+
+                <label for="customer-name">Customer Name</label>
+                <input id="customer-name" required maxlength="100"
+                       placeholder="Customer name">
+
+                <label for="product-name">Product Name</label>
+                <input id="product-name" required maxlength="100"
+                       placeholder="Product name">
+
+                <div class="form-grid">
+                    <div>
+                        <label for="quantity">Quantity</label>
+                        <input id="quantity" type="number" min="1"
+                               step="1" required value="1">
+                    </div>
+                    <div>
+                        <label for="order-status">Status</label>
+                        <select id="order-status" required>
+                            <option value="Completed">Completed</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="unit-price">Unit Price (₹)</label>
+                        <input id="unit-price" type="number" min="0"
+                               step="0.01" required value="0">
+                    </div>
+                    <div>
+                        <label for="unit-cost">Unit Cost (₹)</label>
+                        <input id="unit-cost" type="number" min="0"
+                               step="0.01" required value="0">
+                    </div>
+                </div>
+
+                <p id="form-message" class="message" role="alert"></p>
+
+                <div class="form-actions">
+                    <button type="button" class="secondary-button"
+                            id="cancel-modal">Cancel</button>
+                    <button type="submit" class="primary-button"
+                            id="save-order-button">Save Order</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

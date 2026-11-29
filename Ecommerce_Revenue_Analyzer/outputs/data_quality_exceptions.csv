@@ -1,0 +1,5 @@
+source_file,record_id,issue_type,details
+orders.csv,O1010,Duplicate order ID,Repeated order_id removed; first record retained.
+order_items.csv,I011,Duplicate item ID,Repeated item_id removed; first record retained.
+orders.csv,O1013,Invalid order status,Status 'UnknownStatus' changed to 'Delivered' for demonstration.
+order_items.csv,I015,Orphan order item,Order O9999 does not exist; row excluded from totals.
